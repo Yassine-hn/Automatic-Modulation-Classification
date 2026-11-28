@@ -1,0 +1,22 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large datasets and model weights
+data/*.pkl
+data/*.tar.bz2
+data/*.h5
+data/*.hdf5
+checkpoints/*.pth
+checkpoints/*.pt
+
+# OS
+.DS_Store
+Thumbs.db
